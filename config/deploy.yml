@@ -8,7 +8,7 @@ servers:
 
 proxy:
   run:
-    version: v0.10.4
+    version: v0.10.5
   ssl: true
   host: eaglevet.greenbelt.software
   app_port: 8080
